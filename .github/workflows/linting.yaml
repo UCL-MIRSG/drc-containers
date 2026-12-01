@@ -25,6 +25,6 @@ jobs:
       contents: read
     runs-on: ubuntu-slim
     steps:
-      - uses: UCL-MIRSG/.github/actions/linting@e4daf6da08d7b05e7442512fb07ae4c7d9bc1e99 # v0
+      - uses: UCL-MIRSG/.github/actions/linting@03819f6b0c5db75bc675ff19628b90c5a42e1fa3 # v0
         with:
           pre-commit-config: ./.pre-commit-config.yaml
